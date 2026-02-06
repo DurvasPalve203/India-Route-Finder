@@ -1,41 +1,39 @@
-<<<<<<< HEAD
-# City Navigation and Analysis Project
+# India Route Finder
 
-A data science project for analyzing and finding shortest paths in Indian cities using various graph algorithms.
+India Route Finder is a web-based application that finds the shortest route between Indian cities using graph algorithms. It demonstrates practical implementation of Data Structures and Algorithms with real-world city navigation and visualization.
 
 ## Features
-- Graph implementation with multiple pathfinding algorithms
-- Dijkstra's algorithm (with and without heaps)
-- BFS traversal
+- Shortest route calculation between Indian cities
+- Dijkstra’s Algorithm (with and without heap optimization)
+- Breadth-First Search (BFS)
 - City dataset analysis
-- Web interface for visualization
+- Web-based visualization interface
+
+## Algorithms Used
+- Graph data structures
+- Dijkstra’s Algorithm
+- Breadth-First Search (BFS)
 
 ## Project Structure
-- `main.cpp` - Main application entry point
-- `graph.cpp/h` - Graph data structure implementation
-- `dijkstra.cpp/h` - Dijkstra's shortest path algorithm
-- `dijkstra_heap.cpp/h` - Dijkstra's algorithm with heap optimization
-- `bfs.cpp` - Breadth-first search implementation
-- `analysis.cpp/h` - Graph analysis utilities
-- `app.py` - Flask web application
-- `templates/index.html` - Web interface
-- `indian-cities-dataset.csv` - City dataset
+- `main.cpp` – Core algorithm execution
+- `graph.cpp / graph.h` – Graph implementation
+- `dijkstra.cpp / dijkstra.h` – Dijkstra algorithm
+- `dijkstra_heap.cpp / dijkstra_heap.h` – Optimized Dijkstra
+- `bfs.cpp` – BFS traversal
+- `analysis.cpp / analysis.h` – Graph analysis utilities
+- `app.py` – Flask web application
+- `templates/index.html` – Web interface
+- `indian-cities-dataset.csv` – Indian cities dataset
 
-## Building
+## Usage
+Compile and run the algorithm core, or start the web interface for interactive visualization.
+
 ```bash
+# Build
 g++ -o main main.cpp graph.cpp dijkstra.cpp dijkstra_heap.cpp bfs.cpp analysis.cpp
-```
 
-## Running
-```bash
+# Run algorithm
 ./main
-```
 
-## Web Interface
-```bash
+# Run web interface
 python app.py
-```
-=======
-# India-Route-Finder
-India Route Finder is a web-based application that finds the shortest route between Indian cities using graph algorithms like Dijkstra. Users enter source and destination cities to view the shortest distance, step-by-step path, and an interactive map visualization, combining data structures with real-world web mapping.
->>>>>>> ca81a094e495657a5508f725358ec69be7455350
