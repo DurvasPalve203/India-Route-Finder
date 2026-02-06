@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # City Navigation and Analysis Project
 
 A data science project for analyzing and finding shortest paths in Indian cities using various graph algorithms.
@@ -34,3 +35,7 @@ g++ -o main main.cpp graph.cpp dijkstra.cpp dijkstra_heap.cpp bfs.cpp analysis.c
 ```bash
 python app.py
 ```
+=======
+# India-Route-Finder
+India Route Finder is a web-based application that finds the shortest route between Indian cities using graph algorithms like Dijkstra. Users enter source and destination cities to view the shortest distance, step-by-step path, and an interactive map visualization, combining data structures with real-world web mapping.
+>>>>>>> ca81a094e495657a5508f725358ec69be7455350
